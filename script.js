@@ -474,21 +474,6 @@
           ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
           ctx.fillStyle = `rgba(215, 184, 114, ${p.alpha})`;
           ctx.fill();
-
-          // Delicate constellation hairlines between close motes
-          for (let j = i + 1; j < particles.length; j++) {
-            const q = particles[j];
-            const dist = Math.hypot(p.x - q.x, p.y - q.y);
-            if (dist < 105) {
-              const lineAlpha = (1 - dist / 105) * 0.12;
-              ctx.beginPath();
-              ctx.moveTo(p.x, p.y);
-              ctx.lineTo(q.x, q.y);
-              ctx.strokeStyle = `rgba(215, 184, 114, ${lineAlpha.toFixed(3)})`;
-              ctx.lineWidth = 0.7;
-              ctx.stroke();
-            }
-          }
         }
       }
       requestAnimationFrame(draw);
