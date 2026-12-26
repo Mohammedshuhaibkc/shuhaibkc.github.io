@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mohammed Shuhaib KC — Business Development Manager | Portfolio</title>
-  <meta name="description" content="Portfolio of Mohammed Shuhaib KC — Business Development Manager specializing in B2B sales, marketing, and business consulting across India and the GCC. 6+ years experience, 200+ clients, 300+ creative projects.">
+  <meta name="description" content="Animated editorial portfolio of Mohammed Shuhaib KC — Business Development Manager specializing in B2B sales, marketing, and business consulting across India and the GCC. 6+ years experience, 200+ clients, 300+ creative projects.">
   <meta name="author" content="Mohammed Shuhaib KC">
   <meta name="theme-color" content="#13382c">
 
@@ -49,23 +49,44 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <!-- Top Reading Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Refined Custom Magnetic Cursor (desktop fine pointers only) -->
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Opening Split Curtain Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-panel preloader-panel--left"></div>
+    <div class="preloader-panel preloader-panel--right"></div>
+    <div class="preloader-mark">
+      <svg class="preloader-ring" viewBox="0 0 88 88" width="88" height="88">
+        <circle class="preloader-ring-track" cx="44" cy="44" r="40" />
+        <circle class="preloader-ring-draw" cx="44" cy="44" r="40" />
+      </svg>
+      <span class="preloader-letters">MS</span>
+      <span class="preloader-caption">Portfolio</span>
+    </div>
+  </div>
+
   <!-- Minimal Sticky Navigation -->
   <header class="site-header" id="site-header">
     <div class="nav-inner">
-      <a href="#top" class="brand-mark" aria-label="Mohammed Shuhaib KC Home">
+      <a href="#top" class="brand-mark magnetic" aria-label="Mohammed Shuhaib KC Home">
         <span class="monogram" aria-hidden="true">MS</span>
         <span class="brand-label">Shuhaib KC</span>
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-        <a href="#profile">Profile</a>
-        <a href="#work">Selected Work</a>
-        <a href="#background">Background</a>
-        <a href="#contact">Contact</a>
+        <a href="#profile" class="magnetic">Profile</a>
+        <a href="#work" class="magnetic">Selected Work</a>
+        <a href="#background" class="magnetic">Background</a>
+        <a href="#contact" class="magnetic">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="./SHUHAIB_KC_PORTFOLIO_.pdf" class="nav-cta" download="SHUHAIB_KC_PORTFOLIO_.pdf" id="nav-download-pdf">
+        <a href="./SHUHAIB_KC_PORTFOLIO_.pdf" class="nav-cta magnetic" download="SHUHAIB_KC_PORTFOLIO_.pdf" id="nav-download-pdf">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -85,40 +106,69 @@
     <!-- Hero Spread (Page 01) -->
     <section class="hero" id="top" aria-label="Introduction">
       <div class="hero-left">
+        <canvas class="ambient-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-glow-orb" aria-hidden="true"></div>
+
         <div class="hero-left-inner">
-          <div class="hero-eyebrow reveal">
-            <span class="monogram monogram--hero" aria-hidden="true">MS</span>
+          <div class="hero-eyebrow hero-intro" style="--intro-delay: 0.1s">
+            <svg class="hero-seal" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+              <circle class="hero-seal-ring" cx="24" cy="24" r="22" />
+              <text x="24" y="29" text-anchor="middle" class="hero-seal-text">MS</text>
+            </svg>
             <span class="eyebrow-text">Portfolio &middot; Selected Work</span>
           </div>
 
-          <div class="hero-heading-group reveal">
+          <div class="hero-heading-group">
             <h1 class="hero-name">
-              <span class="hero-name-first">Mohammed</span>
-              <span class="hero-name-last">Shuhaib KC</span>
+              <span class="line-mask">
+                <span class="hero-name-first line-inner" style="--intro-delay: 0.22s">Mohammed</span>
+              </span>
+              <span class="line-mask">
+                <span class="hero-name-last line-inner" style="--intro-delay: 0.36s">Shuhaib KC</span>
+              </span>
             </h1>
-            <p class="hero-role">Business Development Manager &middot; Sales, Marketing &amp; Consulting</p>
 
-            <div class="hero-actions">
-              <a href="#work" class="btn btn-gold" id="hero-view-work">View Selected Work</a>
-              <a href="./SHUHAIB_KC_PORTFOLIO_.pdf" class="btn btn-outline-light" download="SHUHAIB_KC_PORTFOLIO_.pdf" id="hero-download-pdf">
-                Download PDF
+            <p class="hero-role hero-intro" style="--intro-delay: 0.5s">
+              Business Development Manager &middot; Sales, Marketing &amp; Consulting
+            </p>
+
+            <div class="hero-actions hero-intro" style="--intro-delay: 0.62s">
+              <a href="#work" class="btn btn-gold btn-shine magnetic" id="hero-view-work">
+                <span>View Selected Work</span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+              <a href="./SHUHAIB_KC_PORTFOLIO_.pdf" class="btn btn-outline-light magnetic" download="SHUHAIB_KC_PORTFOLIO_.pdf" id="hero-download-pdf">
+                <span>Download PDF</span>
               </a>
             </div>
           </div>
 
-          <div class="hero-footer-bar reveal">
+          <div class="hero-footer-bar hero-intro" style="--intro-delay: 0.74s">
             <div class="hero-meta">
               <span>Calicut, Kerala, India</span>
               <span class="meta-dot" aria-hidden="true">&middot;</span>
               <a href="tel:+919947261674">+91 99472 61674</a>
             </div>
-            <span class="availability-pill">Available Immediately</span>
+            <span class="availability-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Available Immediately</span>
+            </span>
           </div>
         </div>
       </div>
 
       <div class="hero-right">
-        <div class="portrait-stage reveal">
+        <!-- Subtle rotating geometric orbital decoration -->
+        <svg class="hero-orbit" viewBox="0 0 520 520" aria-hidden="true">
+          <circle class="hero-orbit-circle" cx="260" cy="260" r="248" />
+          <circle class="hero-orbit-dot" cx="260" cy="12" r="4" />
+          <circle class="hero-orbit-dot hero-orbit-dot--opp" cx="260" cy="508" r="3" />
+        </svg>
+
+        <div class="portrait-stage" id="portrait-stage">
           <div class="portrait-arch-frame">
             <img
               src="./assets/shuhaib-portrait.png"
@@ -129,10 +179,48 @@
               fetchpriority="high"
             >
           </div>
-          <div class="portrait-arch-outline" aria-hidden="true"></div>
+          <svg class="portrait-arch-svg" viewBox="0 0 400 532" fill="none" aria-hidden="true">
+            <path
+              class="portrait-arch-stroke"
+              d="M1,531 L1,200 A199,199 0 0,1 399,200 L399,531 Z"
+            />
+          </svg>
+          <div class="portrait-badge" aria-hidden="true">
+            <span class="portrait-badge-num">6+</span>
+            <span class="portrait-badge-label">Years<br>B2B Exp.</span>
+          </div>
         </div>
+
+        <a href="#profile" class="scroll-cue" aria-label="Scroll to profile">
+          <span class="scroll-cue-text">Scroll</span>
+          <span class="scroll-cue-line"></span>
+        </a>
       </div>
     </section>
+
+    <!-- Continuous Kinetic Marquee Ticker -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>B2B Sales</span><span class="marquee-star">&#10022;</span>
+          <span>Business Consulting</span><span class="marquee-star">&#10022;</span>
+          <span>Marketing &amp; Branding</span><span class="marquee-star">&#10022;</span>
+          <span>India &amp; GCC</span><span class="marquee-star">&#10022;</span>
+          <span>Team Management (15+)</span><span class="marquee-star">&#10022;</span>
+          <span>300+ Creative Projects</span><span class="marquee-star">&#10022;</span>
+          <span>Available Immediately</span><span class="marquee-star">&#10022;</span>
+        </div>
+        <div class="marquee-group">
+          <span>B2B Sales</span><span class="marquee-star">&#10022;</span>
+          <span>Business Consulting</span><span class="marquee-star">&#10022;</span>
+          <span>Marketing &amp; Branding</span><span class="marquee-star">&#10022;</span>
+          <span>India &amp; GCC</span><span class="marquee-star">&#10022;</span>
+          <span>Team Management (15+)</span><span class="marquee-star">&#10022;</span>
+          <span>300+ Creative Projects</span><span class="marquee-star">&#10022;</span>
+          <span>Available Immediately</span><span class="marquee-star">&#10022;</span>
+        </div>
+      </div>
+    </div>
 
     <!-- Section 01: Profile & Positioning (Page 02) -->
     <section class="section section-profile" id="profile" aria-labelledby="profile-heading">
@@ -142,31 +230,41 @@
           <span class="page-index" aria-hidden="true">02 / 06</span>
         </div>
 
-        <div class="profile-statement reveal">
-          <h2 id="profile-heading" class="editorial-headline">
-            Helping business owners turn an idea into <em>a working plan.</em>
+        <div class="profile-statement">
+          <h2 id="profile-heading" class="editorial-headline reveal">
+            Helping business owners turn an idea into
+            <em class="underline-draw">
+              a working plan.
+              <svg class="drawn-underline" viewBox="0 0 360 18" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M2,13 C95,4 220,2 358,11" />
+              </svg>
+            </em>
           </h2>
-          <p class="editorial-lead">
+          <p class="editorial-lead reveal" style="--reveal-delay: 0.12s">
             With 6+ years of B2B and client-facing experience across India and the GCC, I combine research, relationship building, team leadership, and follow-through to grow accounts across digital marketing, branding, real estate, interior design, financial services, and travel.
           </p>
         </div>
 
         <div class="metrics-strip reveal" role="list" aria-label="Career highlights">
-          <article class="metric-item" role="listitem">
+          <article class="metric-item" role="listitem" style="--stagger: 0">
             <span class="metric-value" data-target="6" data-suffix="+">6+</span>
             <p class="metric-label">Years of B2B &amp; client-facing experience</p>
+            <div class="metric-bar" aria-hidden="true"><span style="--fill: 82%"></span></div>
           </article>
-          <article class="metric-item" role="listitem">
+          <article class="metric-item" role="listitem" style="--stagger: 1">
             <span class="metric-value" data-target="200" data-suffix="+">200+</span>
             <p class="metric-label">Clients partnered with across India &amp; the GCC</p>
+            <div class="metric-bar" aria-hidden="true"><span style="--fill: 90%"></span></div>
           </article>
-          <article class="metric-item" role="listitem">
+          <article class="metric-item" role="listitem" style="--stagger: 2">
             <span class="metric-value" data-target="15" data-suffix="+">15+</span>
             <p class="metric-label">Team members managed across companies</p>
+            <div class="metric-bar" aria-hidden="true"><span style="--fill: 74%"></span></div>
           </article>
-          <article class="metric-item" role="listitem">
+          <article class="metric-item" role="listitem" style="--stagger: 3">
             <span class="metric-value" data-target="300" data-suffix="+">300+</span>
             <p class="metric-label">Creative projects delivered (up to 70% engagement lift)</p>
+            <div class="metric-bar" aria-hidden="true"><span style="--fill: 96%"></span></div>
           </article>
         </div>
       </div>
@@ -175,14 +273,15 @@
     <!-- Selected Work Showcase (Pages 03–05) -->
     <section class="section section-work" id="work" aria-labelledby="work-heading">
       <div class="container">
-        <div class="work-header reveal">
-          <div class="section-meta-bar section-meta-bar--compact">
+        <div class="work-header">
+          <div class="section-meta-bar section-meta-bar--compact reveal">
             <span class="eyebrow eyebrow--gold">02 &middot; Selected Work</span>
             <span class="page-index" aria-hidden="true">03 &ndash; 05 / 06</span>
           </div>
-          <div class="work-header-row">
+          <div class="work-header-row reveal" style="--reveal-delay: 0.08s">
             <h2 id="work-heading" class="section-title">Anonymised <em>engagements.</em></h2>
-            <div class="work-filter" role="tablist" aria-label="Filter selected work">
+            <div class="work-filter" id="work-filter" role="tablist" aria-label="Filter selected work">
+              <span class="filter-indicator" id="filter-indicator" aria-hidden="true"></span>
               <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" id="filter-all">All (3)</button>
               <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="travel" id="filter-travel">01 Travel</button>
               <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="content" id="filter-content">02 Content</button>
@@ -193,15 +292,25 @@
 
         <div class="case-list" id="case-list">
           <!-- Case Study 01 -->
-          <article class="case-spread reveal" data-category="travel" id="case-01">
+          <article class="case-spread tilt-card reveal" data-category="travel" id="case-01">
             <div class="case-panel case-panel--forest">
+              <!-- Ambient travel arcs motif -->
+              <svg class="case-motif case-motif--travel" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+                <circle cx="240" cy="80" r="140" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="4 8"/>
+                <circle cx="240" cy="80" r="95" stroke="currentColor" stroke-opacity="0.12"/>
+                <path class="motif-draw" d="M20,270 Q140,110 280,90" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="6 6"/>
+                <circle class="motif-pulse" cx="280" cy="90" r="4.5" fill="currentColor" fill-opacity="0.65"/>
+                <circle cx="20" cy="270" r="3.5" fill="currentColor" fill-opacity="0.45"/>
+              </svg>
+
               <span class="case-eyebrow">Selected Work &middot; 01</span>
               <div class="case-panel-body">
-                <span class="case-ghost-num" aria-hidden="true">01</span>
+                <span class="case-ghost-num parallax-num" aria-hidden="true">01</span>
                 <h3 class="case-title">Cross-Border B2B Travel Solutions</h3>
               </div>
               <div class="case-tags">UAE &middot; Bali &middot; India</div>
             </div>
+
             <div class="case-detail">
               <div class="case-detail-top">
                 <span class="eyebrow eyebrow--gold">Anonymised Engagement</span>
@@ -209,15 +318,15 @@
               </div>
 
               <dl class="case-rows">
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 0">
                   <dt>Context</dt>
                   <dd>Ongoing independent B2B travel consulting supporting cross-border travel coordination for agencies and partners.</dd>
                 </div>
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 1">
                   <dt>What I Did</dt>
                   <dd>Planned and delivered end-to-end travel solutions covering itinerary design through on-ground coordination, while negotiating package rates with suppliers.</dd>
                 </div>
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 2">
                   <dt>Outcome</dt>
                   <dd>Built long-term partnerships with travel agencies and suppliers across three international and domestic destinations.</dd>
                 </div>
@@ -231,15 +340,23 @@
           </article>
 
           <!-- Case Study 02 -->
-          <article class="case-spread reveal" data-category="content" id="case-02">
+          <article class="case-spread tilt-card reveal" data-category="content" id="case-02">
             <div class="case-panel case-panel--gold">
+              <!-- Ambient lens / frame rings motif -->
+              <svg class="case-motif case-motif--content" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+                <circle class="motif-spin-slow" cx="235" cy="95" r="105" stroke="currentColor" stroke-opacity="0.16" stroke-dasharray="18 10"/>
+                <circle cx="235" cy="95" r="68" stroke="currentColor" stroke-opacity="0.18"/>
+                <rect x="185" y="45" width="100" height="100" rx="8" stroke="currentColor" stroke-opacity="0.14" transform="rotate(14 235 95)"/>
+              </svg>
+
               <span class="case-eyebrow">Selected Work &middot; 02</span>
               <div class="case-panel-body">
-                <span class="case-ghost-num" aria-hidden="true">02</span>
+                <span class="case-ghost-num parallax-num" aria-hidden="true">02</span>
                 <h3 class="case-title">Creative Digital Content Program</h3>
               </div>
               <div class="case-tags">Photography &middot; Video &middot; Content</div>
             </div>
+
             <div class="case-detail">
               <div class="case-detail-top">
                 <span class="eyebrow eyebrow--gold">Anonymised Engagement</span>
@@ -247,15 +364,15 @@
               </div>
 
               <dl class="case-rows">
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 0">
                   <dt>Context</dt>
                   <dd>Multi-format creative production delivered for business clients seeking stronger digital presence and audience engagement.</dd>
                 </div>
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 1">
                   <dt>What I Did</dt>
                   <dd>Managed and delivered creative projects spanning photography, videography, and digital content tailored to client branding needs.</dd>
                 </div>
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 2">
                   <dt>Outcome</dt>
                   <dd>Consistent multi-project execution that strengthened client engagement across digital channels.</dd>
                 </div>
@@ -269,15 +386,27 @@
           </article>
 
           <!-- Case Study 03 -->
-          <article class="case-spread reveal" data-category="growth" id="case-03">
+          <article class="case-spread tilt-card reveal" data-category="growth" id="case-03">
             <div class="case-panel case-panel--emerald">
+              <!-- Ambient connected nodes motif -->
+              <svg class="case-motif case-motif--growth" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+                <path d="M120,60 L250,45 L285,155 L175,180 Z" stroke="currentColor" stroke-opacity="0.16" stroke-width="1.2"/>
+                <line x1="120" y1="60" x2="285" y2="155" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="4 6"/>
+                <line x1="250" y1="45" x2="175" y2="180" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="4 6"/>
+                <circle class="motif-pulse" cx="120" cy="60" r="5" fill="currentColor" fill-opacity="0.48"/>
+                <circle class="motif-pulse motif-pulse--delay" cx="250" cy="45" r="4" fill="currentColor" fill-opacity="0.55"/>
+                <circle class="motif-pulse motif-pulse--delay2" cx="285" cy="155" r="5.5" fill="currentColor" fill-opacity="0.42"/>
+                <circle cx="175" cy="180" r="4" fill="currentColor" fill-opacity="0.5"/>
+              </svg>
+
               <span class="case-eyebrow">Selected Work &middot; 03</span>
               <div class="case-panel-body">
-                <span class="case-ghost-num" aria-hidden="true">03</span>
+                <span class="case-ghost-num parallax-num" aria-hidden="true">03</span>
                 <h3 class="case-title">Multi-Venture Account Growth</h3>
               </div>
               <div class="case-tags">India &amp; GCC</div>
             </div>
+
             <div class="case-detail">
               <div class="case-detail-top">
                 <span class="eyebrow eyebrow--gold">Anonymised Engagement</span>
@@ -285,15 +414,15 @@
               </div>
 
               <dl class="case-rows">
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 0">
                   <dt>Context</dt>
                   <dd>B2B business development across India and the GCC connecting companies with specialist service ventures.</dd>
                 </div>
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 1">
                   <dt>What I Did</dt>
                   <dd>Managed client onboarding and long-term relationships spanning digital marketing, branding, financial services, and interior design.</dd>
                 </div>
-                <div class="case-row">
+                <div class="case-row" style="--row-i: 2">
                   <dt>Execution</dt>
                   <dd>Tracked leads, conversions, and account performance using Microsoft Excel, ClickUp, and Microsoft Teams.</dd>
                 </div>
@@ -320,73 +449,84 @@
         <h2 id="background-heading" class="sr-only">Career snapshot, capabilities, tools, education, and achievement</h2>
 
         <div class="background-grid">
-          <!-- Left Column: Career Snapshot -->
+          <!-- Left Column: Animated Career Timeline -->
           <div class="bg-col reveal">
             <h3 class="column-heading">Career Snapshot</h3>
-            <ol class="timeline">
-              <li class="timeline-item">
-                <span class="timeline-period">Jun &ndash; Sep 2026</span>
-                <div class="timeline-content">
-                  <strong class="timeline-role">Business Development Manager</strong>
-                  <span class="timeline-company">Folk and Flow</span>
-                </div>
-              </li>
-              <li class="timeline-item">
-                <span class="timeline-period">Aug 2025 &ndash; May 2026</span>
-                <div class="timeline-content">
-                  <strong class="timeline-role">Business Development Manager</strong>
-                  <span class="timeline-company">Atman Mission</span>
-                </div>
-              </li>
-              <li class="timeline-item">
-                <span class="timeline-period">Nov 2024 &ndash; Aug 2025</span>
-                <div class="timeline-content">
-                  <strong class="timeline-role">Realtor (Property Sales)</strong>
-                  <span class="timeline-company">Ecomount Builders</span>
-                </div>
-              </li>
-              <li class="timeline-item">
-                <span class="timeline-period">Feb 2020 &ndash; Present</span>
-                <div class="timeline-content">
-                  <strong class="timeline-role">Freelance B2B Travel &amp; Marketing Consultant</strong>
-                  <span class="timeline-company">Self-Employed</span>
-                </div>
-              </li>
-            </ol>
+            <div class="timeline-wrap" id="timeline-wrap">
+              <div class="timeline-rail" aria-hidden="true">
+                <span class="timeline-rail-fill" id="timeline-rail-fill"></span>
+              </div>
+              <ol class="timeline">
+                <li class="timeline-item" style="--stagger: 0">
+                  <span class="timeline-node" aria-hidden="true"></span>
+                  <span class="timeline-period">Jun &ndash; Sep 2026</span>
+                  <div class="timeline-content">
+                    <strong class="timeline-role">Business Development Manager</strong>
+                    <span class="timeline-company">Folk and Flow</span>
+                  </div>
+                </li>
+                <li class="timeline-item" style="--stagger: 1">
+                  <span class="timeline-node" aria-hidden="true"></span>
+                  <span class="timeline-period">Aug 2025 &ndash; May 2026</span>
+                  <div class="timeline-content">
+                    <strong class="timeline-role">Business Development Manager</strong>
+                    <span class="timeline-company">Atman Mission</span>
+                  </div>
+                </li>
+                <li class="timeline-item" style="--stagger: 2">
+                  <span class="timeline-node" aria-hidden="true"></span>
+                  <span class="timeline-period">Nov 2024 &ndash; Aug 2025</span>
+                  <div class="timeline-content">
+                    <strong class="timeline-role">Realtor (Property Sales)</strong>
+                    <span class="timeline-company">Ecomount Builders</span>
+                  </div>
+                </li>
+                <li class="timeline-item" style="--stagger: 3">
+                  <span class="timeline-node" aria-hidden="true"></span>
+                  <span class="timeline-period">Feb 2020 &ndash; Present</span>
+                  <div class="timeline-content">
+                    <strong class="timeline-role">Freelance B2B Travel &amp; Marketing Consultant</strong>
+                    <span class="timeline-company">Self-Employed</span>
+                  </div>
+                </li>
+              </ol>
+            </div>
           </div>
 
-          <!-- Right Column: Capabilities, Tools & Education -->
-          <div class="bg-col reveal">
+          <!-- Right Column: Staggered Capabilities, Tools & Education -->
+          <div class="bg-col reveal" style="--reveal-delay: 0.12s">
             <div class="bg-block">
               <h3 class="column-heading">Capabilities &amp; Tools</h3>
               <ul class="pill-list" aria-label="Core capabilities">
-                <li class="pill pill--cream">Team Management (15+)</li>
-                <li class="pill pill--cream">Business Consulting</li>
-                <li class="pill pill--cream">B2B Sales</li>
-                <li class="pill pill--cream">Marketing &amp; Branding</li>
-                <li class="pill pill--cream">Networking &amp; Accounts</li>
+                <li class="pill pill--cream" style="--pi: 0">Team Management (15+)</li>
+                <li class="pill pill--cream" style="--pi: 1">Business Consulting</li>
+                <li class="pill pill--cream" style="--pi: 2">B2B Sales</li>
+                <li class="pill pill--cream" style="--pi: 3">Marketing &amp; Branding</li>
+                <li class="pill pill--cream" style="--pi: 4">Networking &amp; Accounts</li>
               </ul>
               <ul class="pill-list pill-list--tools" aria-label="Tools and software">
-                <li class="pill pill--forest">Microsoft Excel</li>
-                <li class="pill pill--forest">Power BI</li>
-                <li class="pill pill--forest">ClickUp</li>
-                <li class="pill pill--forest">Microsoft Teams</li>
+                <li class="pill pill--forest" style="--pi: 5">Microsoft Excel</li>
+                <li class="pill pill--forest" style="--pi: 6">Power BI</li>
+                <li class="pill pill--forest" style="--pi: 7">ClickUp</li>
+                <li class="pill pill--forest" style="--pi: 8">Microsoft Teams</li>
               </ul>
             </div>
 
             <div class="bg-block">
               <h3 class="column-heading">Education &amp; Achievement</h3>
               <ul class="education-list">
-                <li>
+                <li style="--ei: 0">
                   <strong>Data Analyst &amp; Business Analyst Program</strong>
                   <span class="edu-sep">&middot;</span> Skillovilla (2024&ndash;2025)
                 </li>
-                <li>
+                <li style="--ei: 1">
                   <strong>B.A. in Economics</strong>
                   <span class="edu-sep">&middot;</span> University of Calicut, Kerala (2017&ndash;2020)
                 </li>
-                <li class="edu-highlight">
-                  <strong>Qualified UPSC Civil Services Prelims 2024</strong>
+                <li class="edu-highlight" style="--ei: 2">
+                  <span class="edu-shimmer">
+                    <strong>Qualified UPSC Civil Services Prelims 2024</strong>
+                  </span>
                 </li>
               </ul>
             </div>
@@ -398,34 +538,43 @@
 
   <!-- Contact Footer CTA (Page 06 Band) -->
   <footer class="site-footer" id="contact">
-    <div class="container">
+    <canvas class="ambient-canvas" id="footer-canvas" aria-hidden="true"></canvas>
+    <div class="container footer-inner">
       <div class="footer-grid reveal">
         <div class="footer-left">
-          <h2 class="footer-headline">Let&rsquo;s work <em>together.</em></h2>
+          <h2 class="footer-headline">
+            Let&rsquo;s work
+            <em class="underline-draw underline-draw--light">
+              together.
+              <svg class="drawn-underline" viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M2,12 C68,3 158,3 238,10" />
+              </svg>
+            </em>
+          </h2>
           <p class="footer-sub">Open to relocate to the UAE / GCC &middot; Available immediately</p>
           <div class="footer-extra-actions">
-            <a href="./SHUHAIB_KC_PORTFOLIO_.pdf" class="footer-pdf-link" download="SHUHAIB_KC_PORTFOLIO_.pdf" id="footer-download-pdf">
-              Download PDF Portfolio (6 pages)
-              <span aria-hidden="true">&rarr;</span>
+            <a href="./SHUHAIB_KC_PORTFOLIO_.pdf" class="footer-pdf-link magnetic" download="SHUHAIB_KC_PORTFOLIO_.pdf" id="footer-download-pdf">
+              <span>Download PDF Portfolio (6 pages)</span>
+              <span class="footer-arrow" aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </div>
 
         <div class="footer-links">
-          <a href="https://wa.me/message/2EPLGC4NZB2JL1" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-whatsapp">
+          <a href="https://wa.me/message/2EPLGC4NZB2JL1" target="_blank" rel="noopener noreferrer" class="contact-link magnetic" id="contact-whatsapp">
             <span class="contact-label">WhatsApp</span>
             <span class="contact-value">+91 99472 61674</span>
           </a>
           <div class="contact-link-group">
-            <a href="mailto:shuhaibkcskc@gmail.com" class="contact-link" id="contact-email">
+            <a href="mailto:shuhaibkcskc@gmail.com" class="contact-link magnetic" id="contact-email">
               <span class="contact-label">Email</span>
               <span class="contact-value">shuhaibkcskc@gmail.com</span>
             </a>
-            <button type="button" class="copy-email-btn" id="copy-email-btn" data-email="shuhaibkcskc@gmail.com" aria-label="Copy email address">
+            <button type="button" class="copy-email-btn magnetic" id="copy-email-btn" data-email="shuhaibkcskc@gmail.com" aria-label="Copy email address">
               Copy
             </button>
           </div>
-          <a href="https://linkedin.com/in/shuhaib-kc-" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-linkedin">
+          <a href="https://linkedin.com/in/shuhaib-kc-" target="_blank" rel="noopener noreferrer" class="contact-link magnetic" id="contact-linkedin">
             <span class="contact-label">LinkedIn</span>
             <span class="contact-value">linkedin.com/in/shuhaib-kc-</span>
           </a>
@@ -440,7 +589,12 @@
   </footer>
 
   <!-- Toast feedback for copy action -->
-  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg class="toast-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="toast-text">Email copied to clipboard</span>
+  </div>
 
   <script src="./script.js"></script>
 </body>
